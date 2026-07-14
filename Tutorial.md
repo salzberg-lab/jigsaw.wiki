@@ -1,6 +1,8 @@
-# JIGSAW Tutorial
+# JIGSAW<br>gene prediction using multiple sources of evidence
 
-## Introduction
+## Tutorial
+
+### Introduction
 
 Here we demonstrate the use of JIGSAW with an example. Training and running JIGSAW differs from
 traditional *ab initio* gene prediction programs since it does not rely on the genomic sequence
@@ -15,23 +17,23 @@ gene prediction evidence with coordinates mapping to the sequence. We will use d
 33025 and 42492 for training and run JIGSAW on the data in directory 60001. Next we go over the
 steps for training, the first two steps are already set up for this example.
 
-## Training JIGSAW
+### Training JIGSAW
 
-### 1. Create a training directory
+#### 1. Create a training directory
 
 The training directory will contain the decision trees and related prediction files, along with a file containing the list of evidence you use for annotating your sequence, and a file containing a list of directories where the data is located. For this example, I typed:
 
 `mkdir my_train_dir` to create a training directory (directory should already come with this tutorial).
 
-### 2. Place two files in the training directory (for this tutorial, the files are already located in the *my_train_dir* directory):
+#### 2. Place two files in the training directory (for this tutorial, the files are already located in the *my_train_dir* directory):
 
-#### 1. my_dir_list.txt 
+##### 1. my_dir_list.txt 
 
 Contains the list of directories with the data you will use to train JIGSAW. 
 Each line in the file should contain either the full path name of a directory or the relative path name with respect to the current training directory  (or where you plan to run the training script). 
 Each directory should contain a fasta formatted genomic sequence and the files from the various prediction programs, which contain coordinates mapping to the genomic sequence.
 
-#### 2. my_evidence_list.txt 
+##### 2. my_evidence_list.txt 
 
 This file contains a template listing the evidence files you expect to find and use in each of the directories specified in the `my_dir_list.txt` file. 
 In this example, the *my_evidence_list.txt* contains several lines of information:
@@ -66,7 +68,7 @@ codon and stop codon). Lines 3-7 list the remaining evidence used in the example
 For this tutorial, we prepend the filenames with the name of the directory they are located
 in. This is the default convention for JIGSAW scripts.
 
-### 3.  Run the training procedure.
+#### 3.  Run the training procedure.
 
 Make sure that the programs `train_jigsaw.pl`, `jigsaw` and `mktree` are in a directory in your
 $path (these programs are provided with JIGSAW distribution). From the training directory
@@ -101,7 +103,7 @@ training, all input data is assumed to be sorted in ascending order, prior to in
 After the `train_jigsaw.pl` script is complete, the decision trees should be located in the
 `my_train_dir` and JIGSAW is ready to run.
 
-## Running JIGSAW
+### Running JIGSAW
 
 After training is complete we can run JIGSAW using the *run_jigsaw.pl* script. When running JIGSAW,
 it uses an evidence list file, nearly identical the one described for the training procedure. Before
@@ -145,7 +147,7 @@ not have this evidence, it must remain listed in the evidence list file. If a pa
 evidence is not available (either an empty file or a non existent file), JIGSAW will still run but
 it needs to know that the particular type of evidence is not missing.
 
-## Running JIGSAW with the linear combiner option
+### Running JIGSAW with the linear combiner option
 
 To use JIGSAW's linear combiner option, two changes are made. For the run_jigsaw.pl script, the
 `-lin` option is used, which passes the `-l` flag to the jigsaw binary. The evidence list
@@ -161,7 +163,7 @@ run_jigsaw.pl -lin -f seq -e my_train_dir/my_evidence_list_wghts.txt -d my_train
 
 The output is placed in the file: `60001/60001.jigsaw_output_linoption.gff`
 
-## Evaluating and debugging JIGSAW results
+### Evaluating and debugging JIGSAW results
 
 JIGSAW accuracy is dependent on the accuracy of the predictions fed to the program from gene finders
 and sequence alignments. Therefore, it is important to be aware of the accuracy of the input fed to
@@ -188,7 +190,7 @@ therefore does not require the use of a conversion script.
 1.  From the eval directory cd into *../prog_eval* and type: `more *.report | ../eval/preport.pl`
 to display the results.
 
-## Debugging
+### Debugging
 
 An additional useful tool, is the `-x` option, which requires a filename parameter telling JIGSAW
 where to place the output showing the data JIGSAW uses to make predictions. To test this option,
