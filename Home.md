@@ -17,9 +17,9 @@ JIGSAW to be run without the use of training data. A weight is assigned to each 
 gene predictions are based on a weighted voting scheme, yielding the best 'consensus' predictions.  
   
 Predictions are now available for the ENCODE regions in
-[Human](jigsaw_ucsc.gtf) and viewable as custom tracks in the
+[Human](ftp://ftp.ccb.jhu.edu/pub/software/jigsaw/jigsaw_ucsc.gtf) and viewable as custom tracks in the
 [UCSC Human Genome Browser](https://genome.ucsc.edu/cgi-bin/hgTracks?db=hg17&position=chr10:55153818-55653818&hgt.customText=jigsaw_ucsc.gtf)  
-Predictions available for the [Human genome](jigsaw_human.gtf)
+Predictions available for the [Human genome](ftp://ftp.ccb.jhu.edu/pub/software/jigsaw/jigsaw_human.gtf)
 and viewable as custom tracks in the 
 [UCSC Human Genome Browser](https://genome.ucsc.edu/cgi-bin/hgTracks?db=hg17&position=chr10:55153818-55653818&hgt.customText=jigsaw_human_ucsc.gtf)  
   
@@ -86,7 +86,7 @@ and the type of evidence. JIGSAW reads several coordinate based file formats inc
 
 JIGSAW is developed in C++ and compiles using GNU gcc 3.2 or newer.  
   
-## [Download](jigsaw-3.2.10.tar.gz)
+## [Download](ftp://ftp.ccb.jhu.edu/pub/software/jigsaw/jigsaw-3.2.10.tar.gz)
 
 This software is 
 <a href="https://opensource.org/">OSI Certified Open Source Software<img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Osi_standard_logo.png" alt="OSI Approved" width="60"></a>
@@ -96,12 +96,12 @@ This software is
 
 The distribution includes documentation on how to get started. Included in the distrubtion is a
 tutorial demonstrating step by step the process of training and running JIGSAW. The tutorial is
-available online [HERE](README_tutorial).  
+available online [HERE](ftp://ftp.ccb.jhu.edu/pub/software/jigsaw/README_tutorial).  
   
 ## Software development documentation
 
-[Library API](api/lib_api)    
-[Application API](api/app_api)  
+[Library API](ftp://ftp.ccb.jhu.edu/pub/software/jigsaw/api/lib_api)    
+[Application API](ftp://ftp.ccb.jhu.edu/pub/software/jigsaw/api/app_api)  
 
 ## References
 
@@ -114,7 +114,7 @@ J. E. Allen and S. L. Salzberg.
 *Bioinformatics* 21(18): 3596-3603, 2005.  
   
 J. E. Allen, M. Pertea and S. L. Salzberg. 
-[Computational gene prediction using multiple sources of evidence.](cpaper.pdf) 
+[Computational gene prediction using multiple sources of evidence.](ftp://ftp.ccb.jhu.edu/pub/software/jigsaw/cpaper.pdf) 
 *Genome Research*, 14(1), 2004.  
 
 ## Acknowledgements
