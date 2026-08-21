@@ -26,7 +26,7 @@ and viewable as custom tracks in the
 ## Accuracy
 
 | Prediction Program | Gene Sensitivity | Gene Precision | Exon Sensitivity | Exon Precision | Nucleotide Sensitivity | Nucleotide Precision |
-|--------------------|-----------------:|---------------:|-----------------:|----------------:|-----------------------:|---------------------:|
+|--------------------:|-----------------:|---------------:|-----------------:|----------------:|-----------------------:|---------------------:|
 | JIGSAW | 59% | 66% | 87% | 89% | 90% | 98% |
 | [Ensembl](https://genome.ucsc.edu/cgi-bin/hgTrackUi?hgsid=64273376&c=chr7&g=ensGene) | 62% | 50% | 85% | 80% | 85% | 95% |
 | [UCSC KnownGene track](https://genome.ucsc.edu/cgi-bin/hgTrackUi?hgsid=64273376&c=chr7&g=knownGene) | 65% | 38% | 84% | 77% | 82% | 93% |
@@ -41,7 +41,7 @@ genes (exons/nucleotides) that the program finds.  Precision measures the perce
 program's predicted genes (exons/nucleotides) that are correct.  
 
 | Prediction Program | Correct Genes | Missed Genes | Correct Exons | Missed Exons | Nucleotide Sensitivity |
-|--------------------|--------------:|-------------:|--------------:|-------------:|-----------------------:|
+|--------------------:|--------------:|-------------:|--------------:|-------------:|-----------------------:|
 | JIGSAW | 54% | 3% | 86% | 4% | 97% |
 | [FgenesH](https://www.softberry.com) | 42% | 4% | 80% | 8% | 95% |
 | [GeneMark.hmm](https://opal.biology.gatech.edu/GeneMark) | 26% | 5% | 51% | 28% | 76% |
@@ -54,7 +54,7 @@ GeneMark.hmm, Genscan and splice site predictions from GeneSplicer, sequence ali
 protein database and sequence alignments from the TIGR gene indices.  
 
 | Prediction Program | Correct Genes | Missed Genes | Correct Exons | Missed Exons | Nucleotide Sensitivity |
-|--------------------|--------------:|-------------:|--------------:|-------------:|-----------------------:|
+|--------------------:|--------------:|-------------:|--------------:|-------------:|-----------------------:|
 | JIGSAW | 78% | 1% | 93% | 3% | 98% |
 | [TwinScan](https://genes.cs.wustl.edu) | 67% | 1% | 87% | 4% | 96% |
 | [GeneMark.hmm](https://opal.biology.gatech.edu/GeneMark) | 45% | 2% | 79% | 5% | 96% |
