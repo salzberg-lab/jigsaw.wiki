@@ -84,9 +84,16 @@ and the type of evidence. JIGSAW reads several coordinate based file formats inc
   
 ## System requirements
 
-JIGSAW is developed in C++ and compiles using GNU gcc 3.2 or newer.  
-  
-## [Download](ftp://ftp.ccb.jhu.edu/pub/software/jigsaw/jigsaw-3.2.10.tar.gz)
+JIGSAW is developed in C++ and compiles using GNU gcc 3.2 or newer.    
+To download and compile use the following commands:
+
+```
+git clone https://github.com/salzberg-lab/jigsaw/
+cd jigsaw/src/main
+make
+cp jigsaw ../../bin/
+ls ../../bin/
+``` 
 
 This software is 
 <a href="https://opensource.org/">OSI Certified Open Source Software<img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Osi_standard_logo.png" alt="OSI Approved" width="60"></a>
